@@ -20,6 +20,7 @@ pkgs.mkShell {
   packages = [
     goEnv
     gomod2nix
+    pkgs.tailwindcss_4
     pkgs.zip
   ];
   shellHook = ''
