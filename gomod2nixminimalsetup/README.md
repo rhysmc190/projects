@@ -1,0 +1,1 @@
+first  usage run `git add -A`, then `direnv allow`
