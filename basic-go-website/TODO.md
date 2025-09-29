@@ -1,0 +1,2 @@
+- setup middleware for logging etc
+- Dockerfile/docker compose setup
